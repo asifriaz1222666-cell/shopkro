@@ -1,0 +1,6 @@
+{
+  "name": "ShopKro",
+  "description": "ShopKro — E-Commerce Storefront, Commerce Academy & Real-Time Operations Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
